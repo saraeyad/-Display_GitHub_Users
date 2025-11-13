@@ -12,6 +12,8 @@
     },
     "outDir": "./built",
     "allowJs": true,
+    "checkJs": true,
+    "jsx": "react-jsx",
     "target": "es5"
   }
 }

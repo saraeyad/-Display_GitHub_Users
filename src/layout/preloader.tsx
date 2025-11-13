@@ -1,6 +1,4 @@
-import type { FC } from 'react'
-
-export const Preloader: FC = () => {
+export const Preloader = () => {
   return (
     <div className="fixed inset-0 flex h-full w-full flex-col items-center justify-center gap-6 bg-slate-950 text-slate-200">
       <div className="relative flex h-16 w-16 items-center justify-center">
@@ -11,3 +9,4 @@ export const Preloader: FC = () => {
     </div>
   )
 }
+

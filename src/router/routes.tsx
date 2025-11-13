@@ -15,6 +15,10 @@ export const appRoutes: RouteObject[] = [
     element: <MainLayout />,
     children: [
       {
+        path: '/Display_GitHub_Users',
+        element: <UsersListScreen />,
+      },
+      {
         path: '/',
         element: <UsersListScreen />,
       },
